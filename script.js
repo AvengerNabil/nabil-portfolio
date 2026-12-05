@@ -240,6 +240,14 @@ const PUBLICATIONS = [
     status: 'Accepted',
     statusType: 'published',
   },
+  {
+    title:
+      'ColorTrace: A Privacy-Preserving Client-Side Framework for Multi-Format Dominant Color Extraction and Visual Analytics',
+    authors: 'S. M. Nabil Ausaf et al.',
+    venue: 'IEEE',
+    status: 'Accepted',
+    statusType: 'published',
+  },
 ];
 
 // =========================================================================
