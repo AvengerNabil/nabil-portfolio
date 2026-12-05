@@ -214,27 +214,31 @@ const PUBLICATIONS = [
   {
     title: 'VisioLock: Cross-Media Secure Image Transmission via Audio-Domain Encoding and Device-Bound Cryptography',
     authors: 'S. M. Nabil Ausaf et al.',
-    status: 'Under Review',
-    statusType: 'review',
+    venue: 'Taylor & Francis Books',
+    status: 'Accepted',
+    statusType: 'published',
   },
   {
     title: 'A Multimodal, Infrastructure-Free Offline Emergency Communication System for Mobile Devices',
     authors: 'S. M. Nabil Ausaf et al.',
-    status: 'Under Review',
-    statusType: 'review',
+    venue: 'ACSR (Atlantis Press, Springer Nature)',
+    status: 'Accepted',
+    statusType: 'published',
   },
   {
     title: 'Impact of Social Media Usage on Academic Performance: A Hybrid Machine Learning and SEM Approach',
     authors: 'S. M. Nabil Ausaf et al.',
-    status: 'Under Review',
-    statusType: 'review',
+    venue: 'Taylor & Francis Books',
+    status: 'Accepted',
+    statusType: 'published',
   },
   {
     title:
       'Toward an AI-Assisted Dyslexia Detection Framework for Bangla-Speaking Children: A Cross-Linguistic Conceptual Model Integrating Analytically Transparent Bayesian Attribution and Orthographic Complexity',
     authors: 'S. M. Nabil Ausaf et al.',
-    status: 'Under Review',
-    statusType: 'review',
+    venue: 'IEEE',
+    status: 'Accepted',
+    statusType: 'published',
   },
 ];
 
