@@ -3,311 +3,665 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="S M Nabil Ausaf - CSE Student at DIU, Software Developer skilled in Python, Java, and Flutter. View my projects and experience." />
-  <meta name="keywords" content="Nabil Ausaf, Portfolio, Software Developer, CSE Student, DIU, Python, Java, Flutter" />
-  <meta property="og:title" content="S M Nabil Ausaf — Portfolio" />
-  <meta property="og:description" content="CSE student and software developer showcasing projects and skills in web & app development." />
-  <meta property="og:image" content="nabil.jpg" />
+  <meta name="description" content="S. M. Nabil Ausaf — Computer Science undergraduate, Full-Stack &amp; Android Developer, and Cybersecurity &amp; AI/ML Researcher at Dhaka International University. Explore projects, publications, skills, and CV." />
+  <meta name="keywords" content="S. M. Nabil Ausaf, Nabil Ausaf, AvengerNabil, Full-Stack Developer, Android Developer, Kotlin, Next.js, FastAPI, Python, Cybersecurity Researcher, Deep Learning, Machine Learning, Intrusion Detection Systems, Dhaka International University" />
+  <meta name="author" content="S. M. Nabil Ausaf" />
+  <meta name="theme-color" content="#060d1f" />
+  <link rel="canonical" href="https://avengernabil.github.io/nabil-portfolio/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="S. M. Nabil Ausaf — Full-Stack Developer &amp; CS Researcher" />
+  <meta property="og:description" content="Building intelligent digital experiences through code, creativity, and research. Explore software projects, Android apps, AI/ML research publications, and updated CV." />
+  <meta property="og:image" content="https://avengernabil.github.io/nabil-portfolio/assets/profile.jpg" />
   <meta property="og:url" content="https://avengernabil.github.io/nabil-portfolio/" />
-  <title>S M Nabil Ausaf — Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="nabil.jpg" type="image/jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="S. M. Nabil Ausaf — Full-Stack Developer &amp; CS Researcher" />
+  <meta name="twitter:description" content="Portfolio of S. M. Nabil Ausaf — Full-Stack &amp; Android Developer and Cybersecurity &amp; Deep Learning Researcher at DIU." />
+  <meta name="twitter:image" content="https://avengernabil.github.io/nabil-portfolio/assets/profile.jpg" />
+
+  <title>S. M. Nabil Ausaf — Developer &amp; CS Researcher</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/profile.jpg" type="image/jpeg" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand" aria-hidden="false">
-        <div class="logo">
-          <img src="nabil.jpg" alt="S M Nabil Ausaf" class="logo-img">
-        </div>
-        <div class="brand-text">
-          <div class="brand-name gradient-text-hero">S M Nabil Ausaf</div>
-          <div class="brand-sub">CSE Student • Dhaka International University</div>
-        </div>
-      </div>
+  <div class="bg-grid" aria-hidden="true"></div>
 
-      <nav class="nav">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-        <a href="cv.pdf" download class="btn btn-small">Download CV</a>
-      </nav>
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#hero" class="brand" aria-label="S. M. Nabil Ausaf — Home">
+          <div class="logo">
+            <img src="assets/profile.jpg" alt="S. M. Nabil Ausaf" class="logo-img" width="46" height="46" />
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">S. M. Nabil Ausaf</div>
+            <div class="brand-sub">Developer &amp; CS Researcher</div>
+          </div>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="siteNav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#publications">Research</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+          <div class="nav-cv-group">
+            <a href="assets/Nabil_Ausaf_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-nav-outline">View CV</a>
+            <a href="assets/Nabil_Ausaf_CV.pdf" download="Nabil_Ausaf_CV.pdf" class="btn btn-small">Download CV</a>
+          </div>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- A. HOME / HERO -->
     <section id="hero" class="hero fade-in-up">
       <div class="container hero-inner">
         <div class="hero-left">
-          <h1 class="hero-h1 gradient-text-hero">Hi — I'm Nabil.<br><span class="hero-highlight">I build impactful web & app experiences.</span></h1>
-          <h2 class="hero-h2 gradient-text-sub">CSE student · Tuition teacher · Python · Java · Flutter</h2>
+          <div class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>CSE Undergraduate &amp; Researcher · Dhaka International University</span>
+          </div>
+
+          <h1 class="hero-h1">
+            Hi, I'm <span class="gradient-text-hero">S. M. Nabil Ausaf</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Building Intelligent Digital Experiences Through Code, Creativity &amp; Research.
+          </p>
+
+          <div class="hero-role-bar" aria-live="polite">
+            <span class="role-prefix">Focused on</span>
+            <span class="role-dynamic gradient-text-sub" id="roleRotator">Full-Stack Developer</span>
+          </div>
+
           <p class="hero-lead">
-            Dedicated Computer Science & Engineering student at Dhaka International University.
-            I design and develop clean interfaces, prototypes and small utilities that solve real problems.
+            Computer Science undergraduate and researcher specializing in <strong>Cybersecurity</strong>,
+            <strong>Machine Learning &amp; Deep Learning</strong>, <strong>Full-Stack Web</strong>, and
+            <strong>Native Android Development</strong>. Experienced in building lightweight real-time
+            intrusion detection systems (IDS), AI-driven health &amp; automation platforms, and scalable software.
           </p>
 
           <div class="hero-ctas">
-            <button class="btn btn-primary" onclick="document.querySelector('#projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
-            <a class="btn btn-secondary" href="#contact">Contact Me</a>
-            <a href="cv.pdf" download class="btn btn-ghost">Download CV</a>
+            <a class="btn btn-primary" href="#projects">Explore My Projects</a>
+            <a class="btn btn-secondary" href="#publications">View My Research</a>
+            <a class="btn btn-secondary" href="assets/Nabil_Ausaf_CV.pdf" download="Nabil_Ausaf_CV.pdf">Download My CV</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div class="stat-pill">
+              <span class="stat-value">18+</span>
+              <span class="stat-label">Curated Projects</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">6</span>
+              <span class="stat-label">CV Research Works</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">2</span>
+              <span class="stat-label">Published / Accepted</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Club Leadership Roles</span>
+            </div>
           </div>
         </div>
 
-        <aside class="hero-right card glass">
-          <img src="nabil.jpg" alt="Photo of S M Nabil Ausaf" class="avatar avatar-img" />
-          <div class="profile-name">S M Nabil Ausaf</div>
-          <div class="profile-role">CSE Student • Dhaka International University</div>
+        <aside class="hero-right card glass" aria-label="Profile overview">
+          <div class="avatar-ring">
+            <div class="avatar">
+              <img src="assets/profile.jpg" alt="Portrait of S. M. Nabil Ausaf" class="avatar-img" width="176" height="176" />
+            </div>
+          </div>
+
+          <div class="profile-name">S. M. Nabil Ausaf</div>
+          <div class="profile-role">B.Sc. in CSE · Dhaka International University</div>
+          <div class="profile-status">4th Year, 6th Semester · Expected Graduation: 2027</div>
 
           <div class="profile-meta">
-            <div class="meta-row"><strong>Email</strong><span>smnabilausaf@gmail.com</span></div>
-            <div class="meta-row"><strong>Phone</strong><span>01748146625</span></div>
-            <div class="meta-row"><strong>Location</strong><span>Badda, Dhaka</span></div>
+            <div class="meta-row">
+              <strong>Email</strong>
+              <a href="mailto:nabilausaf0@gmail.com">nabilausaf0@gmail.com</a>
+            </div>
+            <div class="meta-row">
+              <strong>Phone</strong>
+              <a href="tel:+8801748146625">01748146625</a>
+            </div>
+            <div class="meta-row">
+              <strong>Location</strong>
+              <span>Dhaka, Bangladesh</span>
+            </div>
           </div>
 
           <div class="socials">
-            <a class="social-link" href="https://github.com/AvengerNabil" target="_blank" rel="noopener">GitHub</a>
-            <a class="social-link" href="https://codeforces.com/profile/AvengerNabil" target="_blank" rel="noopener">Codeforces</a>
-            <a class="social-link" href="https://www.facebook.com/s.m.nabil.ausaf/" target="_blank" rel="noopener">Facebook</a>
+            <a class="social-link" href="https://github.com/AvengerNabil" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="social-link" href="https://www.linkedin.com/in/nabilausaf/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="social-link" href="https://codeforces.com/profile/AvengerNabil" target="_blank" rel="noopener noreferrer">Codeforces</a>
+            <a class="social-link" href="https://www.facebook.com/s.m.nabil.ausaf/" target="_blank" rel="noopener noreferrer">Facebook</a>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section container about-grid">
-      <div class="about-left card glass">
-        <h3 class="section-title">About Me</h3>
-        <p class="muted">
-          Dedicated Computer Science & Engineering student with a strong foundation in software development,
-          algorithms, and data structures. Passionate about machine learning, web development, and cloud computing.
-          Quick learner who enjoys collaborative, problem-solving projects.
-        </p>
-
-        <h4>Education</h4>
-        <p class="muted">BSc in Computer Science & Engineering — Dhaka International University (Enrolled: 06.09.2023 – Present)</p>
-
-        <h4>HSC</h4>
-        <p class="muted">Govt. Yeasin College, Faridpur — GPA 5.00 / 5.00</p>
+    <!-- B. ABOUT ME -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Introduction</span>
+        <h2 class="section-title">About Me</h2>
       </div>
 
-      <div class="about-right card glass badges">
-        <h3 class="section-title">Quick Facts</h3>
-        <div class="badge-grid">
-          <div class="badge">2 years Tuition Teaching</div>
-          <div class="badge">Executive — CPC</div>
-          <div class="badge">Training and Workshop Coordinator— DIU Speakers Club</div>
-          <div class="badge">Languages: Bangla • English • Hindi</div>
+      <div class="about-grid">
+        <div class="about-left card glass">
+          <div class="about-intro-row">
+            <img src="assets/profile.jpg" alt="S. M. Nabil Ausaf" class="about-thumb" width="84" height="84" loading="lazy" />
+            <div>
+              <h3 class="about-name">S. M. Nabil Ausaf</h3>
+              <p class="about-sub muted">Computer Science Undergraduate, Software Engineer &amp; Researcher</p>
+            </div>
+          </div>
+
+          <p class="muted">
+            I am an ambitious Computer Science &amp; Engineering undergraduate and researcher at
+            <strong>Dhaka International University</strong> with a primary focus on <strong>Cybersecurity</strong>,
+            <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and <strong>Network Security</strong>.
+          </p>
+          <p class="muted">
+            My research focuses on developing lightweight, real-time intrusion detection systems (IDS) for IoT
+            networks and smart city infrastructures, designing secure cross-media communication frameworks,
+            and leveraging neural network architectures (CNN-GRU, 1D-CNN, LSTM) to solve complex security challenges.
+          </p>
+          <p class="muted">
+            Alongside academic research, I build production-oriented full-stack web applications (Next.js, React,
+            FastAPI, Laravel, Supabase), native Kotlin Android applications (MVVM, ExoPlayer/Media3, Firebase),
+            and AI-powered workflow systems—always aiming to turn complex technical ideas into clean, resilient,
+            user-focused software.
+          </p>
+
+          <div class="focus-chips">
+            <span>Cybersecurity &amp; IDS</span>
+            <span>Deep Learning (CNN / GRU / LSTM)</span>
+            <span>Full-Stack Web</span>
+            <span>Native Android (Kotlin)</span>
+            <span>AI Automation</span>
+          </div>
         </div>
+
+        <aside class="about-right card glass">
+          <h3 class="card-heading">At a Glance</h3>
+          <div class="badge-grid">
+            <div class="badge">Lead Researcher — Smart City IDS &amp; AI Threat Detection</div>
+            <div class="badge">NASA Space Apps 2026 Entry — AstraVital AI Platform</div>
+            <div class="badge">Program Manager — DIU Computer Programming Club</div>
+            <div class="badge">Joint Secretary — DIU Robotics Club</div>
+            <div class="badge">Training &amp; Workshop Coordinator — DIU CSE Speakers Club</div>
+            <div class="badge">Languages: Bangla (Native) · English (Professional) · Hindi</div>
+          </div>
+
+          <div class="cv-callout">
+            <div class="cv-callout-title">Updated Curriculum Vitae</div>
+            <p class="muted">View in browser or download my latest academic &amp; software CV (PDF).</p>
+            <div class="cv-callout-actions">
+              <a class="btn btn-primary btn-compact" href="assets/Nabil_Ausaf_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+              <a class="btn btn-secondary btn-compact" href="assets/Nabil_Ausaf_CV.pdf" download="Nabil_Ausaf_CV.pdf">Download PDF</a>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section container">
-      <h3 class="section-title center">Skills</h3>
-      <div class="skills-grid">
-        <div class="skill-card card glass">
-          <div class="skill-name">Python</div>
-        </div>
-        <div class="skill-card card glass">
-          <div class="skill-name">C</div>
-        </div>
-        <div class="skill-card card glass">
-          <div class="skill-name">Java</div>
-        </div>
-        <div class="skill-card card glass">
-          <div class="skill-name">Dart / Flutter</div>
-        </div>
-        <div class="skill-card card glass">
-          <div class="skill-name">HTML & CSS</div>
-        </div>
-        <div class="skill-card card glass">
-          <div class="skill-name">MS Word & Excel</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
+    <!-- C. PROJECTS (ALL AUDITED GITHUB REPOSITORIES) -->
     <section id="projects" class="section container">
-      <h3 class="section-title">Featured Projects</h3>
-      <div class="projects-grid">
-        <article class="project-card card glass">
-          <div class="project-top"></div>
-          <h4>Hostel Management System</h4>
-          <p class="muted">Python console app — registration, room allocation, fee processing, authentication, reporting (file storage).</p>
-          <ul class="project-features">
-            <li>Student registration</li>
-            <li>Room & fee management</li>
-          </ul>
-          <div class="project-actions">
-            <a class="btn btn-secondary" href="https://github.com/AvengerNabil" target="_blank">Code</a>
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-kicker">GitHub Portfolio · github.com/AvengerNabil</span>
+          <h2 class="section-title">Featured &amp; GitHub Projects</h2>
+          <p class="section-subtitle muted">
+            Curated showcase audited directly from my public GitHub repositories—spanning AI/Research platforms,
+            full-stack web systems, native Kotlin Android apps, computer vision tools, and interactive applications.
+          </p>
+        </div>
+      </div>
+
+      <div class="projects-controls card glass">
+        <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="flagship" role="tab" aria-selected="false">Featured</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Vision</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack Web</button>
+          <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Android &amp; Mobile</button>
+          <button type="button" class="filter-btn" data-filter="software" role="tab" aria-selected="false">Algorithms &amp; Games</button>
+        </div>
+
+        <div class="search-wrap">
+          <label for="projectSearch" class="sr-only">Search projects by name, description, or technology</label>
+          <input
+            id="projectSearch"
+            type="search"
+            class="search-input"
+            placeholder="Search projects or tech (e.g. Kotlin, Next.js, OpenCV, AI)..."
+            autocomplete="off"
+          />
+          <span class="search-count" id="projectCount" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+
+      <div class="empty-state card glass" id="projectsEmpty" hidden>
+        <p class="muted">No projects matched your current filter or search query.</p>
+        <button type="button" class="btn btn-secondary btn-compact" id="resetProjects">Reset Filters</button>
+      </div>
+
+      <!-- Academic & CP Open-Source Repositories -->
+      <div class="academic-repos card glass">
+        <div class="academic-repos-head">
+          <div>
+            <h3>Open-Source Coursework &amp; Competitive Programming Repositories</h3>
+            <p class="muted">Additional public repositories documenting university coursework, OS labs, and algorithmic problem solving.</p>
           </div>
+          <a class="btn btn-secondary btn-compact" href="https://github.com/AvengerNabil?tab=repositories" target="_blank" rel="noopener noreferrer">View All on GitHub</a>
+        </div>
+        <div class="academic-repo-grid">
+          <a class="mini-repo" href="https://github.com/AvengerNabil/code" target="_blank" rel="noopener noreferrer">
+            <div class="mini-repo-title">code</div>
+            <div class="mini-repo-desc">180+ Python &amp; C competitive programming solutions, BFS/DFS, and DSA implementations.</div>
+          </a>
+          <a class="mini-repo" href="https://github.com/AvengerNabil/Opareting-System" target="_blank" rel="noopener noreferrer">
+            <div class="mini-repo-title">Opareting-System</div>
+            <div class="mini-repo-desc">Operating Systems lab programs in C/C++ covering scheduling, job sorting, and memory allocation.</div>
+          </a>
+          <a class="mini-repo" href="https://github.com/AvengerNabil/University" target="_blank" rel="noopener noreferrer">
+            <div class="mini-repo-title">University</div>
+            <div class="mini-repo-desc">CSE academic archive including Algorithms coursework, C/Java labs, and technical reports.</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. RESEARCH & PUBLICATIONS -->
+    <section id="publications" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Academic Output</span>
+        <h2 class="section-title">Research &amp; Publications</h2>
+        <p class="section-subtitle muted">
+          Peer-reviewed publications and manuscripts under review across Intrusion Detection Systems,
+          AI-driven Threat Detection, Secure Cross-Media Cryptography, Infrastructure-Free Communications,
+          and Applied Machine Learning.
+        </p>
+      </div>
+
+      <div class="research-domains">
+        <span class="domain-chip">IoT &amp; Smart City IDS</span>
+        <span class="domain-chip">AI in Threat Detection</span>
+        <span class="domain-chip">Cross-Media Cryptography</span>
+        <span class="domain-chip">Offline Emergency Mesh</span>
+        <span class="domain-chip">Hybrid ML &amp; SEM</span>
+        <span class="domain-chip">Explainable AI / Healthcare</span>
+      </div>
+
+      <div class="publications-list" id="publicationsList"></div>
+    </section>
+
+    <!-- E. SKILLS & TECHNOLOGIES -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Technical Stack</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-subtitle muted">
+          Verified languages, frameworks, databases, AI/security architectures, and engineering tools backed by my CV and GitHub repositories.
+        </p>
+      </div>
+
+      <div class="skills-categories">
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-cyan" aria-hidden="true"></span>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Kotlin</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Dart</span>
+          </div>
+        </div>
+
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-blue" aria-hidden="true"></span>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Vite</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Framer Motion</span>
+            <span class="skill-tag">HTML5 &amp; CSS3</span>
+            <span class="skill-tag">Alpine.js</span>
+            <span class="skill-tag">Three.js</span>
+            <span class="skill-tag">Chart.js</span>
+          </div>
+        </div>
+
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-purple" aria-hidden="true"></span>
+            <h3>Backend &amp; Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Laravel</span>
+            <span class="skill-tag">Node.js &amp; Express</span>
+            <span class="skill-tag">Supabase (PostgreSQL)</span>
+            <span class="skill-tag">Firebase (Firestore, Auth, RTDB, FCM)</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">n8n Workflow Automation</span>
+          </div>
+        </div>
+
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-cyan" aria-hidden="true"></span>
+            <h3>Mobile App Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Native Android (Kotlin)</span>
+            <span class="skill-tag">MVVM &amp; Hilt DI</span>
+            <span class="skill-tag">Coroutines &amp; Flow</span>
+            <span class="skill-tag">ExoPlayer / Media3</span>
+            <span class="skill-tag">Material 3 &amp; Jetpack</span>
+            <span class="skill-tag">Flutter</span>
+            <span class="skill-tag">Capacitor</span>
+          </div>
+        </div>
+
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-purple" aria-hidden="true"></span>
+            <h3>AI, Machine Learning &amp; Cybersecurity</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">CNN-GRU &amp; 1D-CNN</span>
+            <span class="skill-tag">LSTM</span>
+            <span class="skill-tag">TensorFlow &amp; Keras</span>
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">Data Preprocessing (PCA, Normalization)</span>
+            <span class="skill-tag">OpenAI &amp; Gemini APIs</span>
+            <span class="skill-tag">Intrusion Detection Systems (IDS)</span>
+            <span class="skill-tag">Network Security</span>
+            <span class="skill-tag">Ethical Hacking Principles</span>
+            <span class="skill-tag">Threat Modeling</span>
+          </div>
+        </div>
+
+        <div class="skill-category card glass">
+          <div class="skill-cat-head">
+            <span class="skill-cat-dot dot-blue" aria-hidden="true"></span>
+            <h3>Development Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">Linux Fundamentals</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Android Studio</span>
+            <span class="skill-tag">Google Colab</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">LaTeX</span>
+            <span class="skill-tag">MS Word &amp; Excel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. EDUCATION -->
+    <section id="education" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item card glass">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="edu-top">
+            <div>
+              <h3 class="edu-degree">Bachelor of Science in Computer Science and Engineering (CSE)</h3>
+              <div class="edu-school">Dhaka International University · Dhaka, Bangladesh</div>
+            </div>
+            <span class="edu-date">2023 – Present</span>
+          </div>
+          <p class="edu-detail muted">
+            <strong>Status:</strong> 6th Semester, 4th Year (Expected Graduation: 2027)
+          </p>
+          <p class="edu-detail muted">
+            <strong>Future Major &amp; Focus Areas:</strong> App Development, Cybersecurity, Machine Learning, and Network Security.
+          </p>
         </article>
 
-        <article class="project-card card glass">
-          <div class="project-top"></div>
-          <h4>Bubble Shooter</h4>
-          <p class="muted">Python (Pygame) game — grid placement, color matching and scoring logic.</p>
-          <div class="project-actions">
-            <a class="btn btn-secondary" href="https://github.com/AvengerNabil" target="_blank">Code</a>
+        <article class="timeline-item card glass">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="edu-top">
+            <div>
+              <h3 class="edu-degree">Higher Secondary Certificate (HSC)</h3>
+              <div class="edu-school">Govt. Yasin College, Faridpur</div>
+            </div>
+            <span class="edu-date">2021</span>
           </div>
+          <p class="edu-detail muted">Group: Science · <strong>GPA: 5.00 / 5.00</strong></p>
         </article>
 
-        <article class="project-card card glass">
-          <div class="project-top"></div>
-          <h4>Chat App Prototype</h4>
-          <p class="muted">Flutter + Firebase — login flow, message list UI and local persistence (prototype).</p>
-          <div class="project-actions">
-            <a class="btn btn-secondary" href="https://github.com/AvengerNabil" target="_blank">Code</a>
+        <article class="timeline-item card glass">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="edu-top">
+            <div>
+              <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
+              <div class="edu-school">Science Division</div>
+            </div>
+            <span class="edu-date">2019</span>
           </div>
-        </article>
-
-        <article class="project-card card glass">
-          <div class="project-top"></div>
-          <h4>Sudoku Solver</h4>
-          <p class="muted">Java GUI — backtracking solver with color-coded validation UI.</p>
-          <div class="project-actions">
-            <a class="btn btn-secondary" href="https://github.com/AvengerNabil" target="_blank">Code</a>
-          </div>
+          <p class="edu-detail muted">Group: Science · <strong>GPA: 4.63 / 5.00</strong></p>
         </article>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- F. EXPERIENCE & ACTIVITIES -->
     <section id="experience" class="section container">
-      <h3 class="section-title">Experience & Activities</h3>
+      <div class="section-header">
+        <span class="section-kicker">Leadership &amp; Community</span>
+        <h2 class="section-title">Experience &amp; Activities</h2>
+        <p class="section-subtitle muted">
+          Student leadership, mentoring, workshop organization, and technical community involvement at Dhaka International University.
+        </p>
+      </div>
+
+      <h3 class="activity-group-title">Club Leadership &amp; Teaching</h3>
+      <div class="experience-grid leadership-grid">
+        <article class="experience-card card glass">
+          <span class="exp-badge">Club Leadership</span>
+          <h4 class="exp-title">Program Manager</h4>
+          <div class="exp-sub">DIU Computer Programming Club (DIU CPC)</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <span class="exp-badge">Club Leadership</span>
+          <h4 class="exp-title">Joint Secretary</h4>
+          <div class="exp-sub">DIU Robotics Club</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <span class="exp-badge">Club Leadership</span>
+          <h4 class="exp-title">Training and Workshop Coordinator</h4>
+          <div class="exp-sub">DIU CSE Speakers Club</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <span class="exp-badge exp-badge-cyan">Teaching</span>
+          <h4 class="exp-title">Private Tuition Teacher</h4>
+          <div class="exp-sub">2 Years Experience · Mentoring students in academics &amp; problem-solving</div>
+        </article>
+      </div>
+
+      <h3 class="activity-group-title">Events, Workshops &amp; Community Involvement</h3>
       <div class="experience-grid">
-        <div class="experience-card card glass">
-          <div class="exp-head">
-            <div class="exp-title">Computer Programming Club (CPC)</div>
-            <div class="exp-sub muted">Former Executive Member</div>
-          </div>
-          <p class="muted">Organized coding events and workshops; collaborated on club coding projects.</p>
-        </div>
+        <article class="experience-card card glass">
+          <h4 class="exp-title">Organizer</h4>
+          <div class="exp-sub">Career Acceleration Program – Jump from Skill.Jobs</div>
+        </article>
 
-        <div class="experience-card card glass">
-          <div class="exp-head">
-            <div class="exp-title">DIU Speakers Club</div>
-            <div class="exp-sub muted">Executive Member</div>
-          </div>
-          <p class="muted">Public speaking & event coordination experience.</p>
-        </div>
+        <article class="experience-card card glass">
+          <h4 class="exp-title">Workshop Organizer</h4>
+          <div class="exp-sub">Smart Plant Guardian Workshop · Organized by DIU Robotics Club</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <h4 class="exp-title">Poster Presenter</h4>
+          <div class="exp-sub">Fall Fest 2024</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <h4 class="exp-title">Organizer</h4>
+          <div class="exp-sub">University Technical Fests and CSE Events</div>
+        </article>
+
+        <article class="experience-card card glass">
+          <h4 class="exp-title">Volunteer</h4>
+          <div class="exp-sub">Community Technical Workshops and Seminars</div>
+        </article>
       </div>
     </section>
 
-    <!-- HOBBIES -->
-    <section id="hobbies" class="section container">
-      <h3 class="section-title">Hobbies</h3>
-      <div class="hobbies-grid">
-        <div class="hobby-card card glass">
-          <span class="hobby-emoji" aria-hidden="true">⚽</span>
-          <div class="hobby-name">Playing football</div>
-        </div>
-
-        <div class="hobby-card card glass">
-          <span class="hobby-emoji" aria-hidden="true">🏏</span>
-          <div class="hobby-name">Cricket</div>
-        </div>
-
-        <div class="hobby-card card glass">
-          <span class="hobby-emoji" aria-hidden="true">🎴</span>
-          <div class="hobby-name">Playing cards</div>
-        </div>
-
-        <div class="hobby-card card glass">
-          <span class="hobby-emoji" aria-hidden="true">📚</span>
-          <div class="hobby-name">Reading books</div>
-        </div>
-
-        <div class="hobby-card card glass">
-          <span class="hobby-emoji" aria-hidden="true">🎬</span>
-          <div class="hobby-name">Watching movies</div>
-        </div>
+    <!-- H. CONTACT -->
+    <section id="contact" class="section container">
+      <div class="section-header">
+        <span class="section-kicker">Let's Connect</span>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle muted">
+          Open to software engineering roles, Android/full-stack projects, and cybersecurity or AI/ML research collaborations.
+        </p>
       </div>
-    </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section container contact-grid">
-      <div class="card glass contact-card">
-        <h3 class="section-title">Contact</h3>
-        <p class="muted">Send a message — this form opens your email client with the message pre-filled.</p>
+      <div class="contact-grid">
+        <div class="card glass contact-card">
+          <h3 class="card-heading">Send a Message</h3>
+          <p class="muted" style="margin-top:0">This form composes an email pre-filled in your default mail client.</p>
 
-        <form id="contactForm" onsubmit="sendMail(event)" class="contact-form" autocomplete="on">
-          <label>
-            <span class="label">Your name</span>
-            <input required name="name" placeholder="Your name" />
-          </label>
+          <form id="contactForm" class="contact-form" autocomplete="on">
+            <label>
+              <span class="label">Your name</span>
+              <input required name="name" placeholder="Your full name" />
+            </label>
 
-          <label>
-            <span class="label">Your email</span>
-            <input required type="email" name="email" placeholder="you@example.com" />
-          </label>
+            <label>
+              <span class="label">Your email</span>
+              <input required type="email" name="email" placeholder="you@example.com" />
+            </label>
 
-          <label>
-            <span class="label">Message</span>
-            <textarea required name="message" rows="5" placeholder="Write your message..."></textarea>
-          </label>
+            <label>
+              <span class="label">Subject</span>
+              <input name="subject" placeholder="Collaboration, internship, or project inquiry" />
+            </label>
 
-          <div style="display:flex;gap:12px;flex-wrap:wrap">
-            <button class="btn btn-primary" type="submit">Send Message</button>
-            <a class="btn btn-ghost" href="mailto:smnabilausaf@gmail.com">Email Directly</a>
+            <label>
+              <span class="label">Message</span>
+              <textarea required name="message" rows="5" placeholder="Write your message..."></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <a class="btn btn-secondary" href="mailto:nabilausaf0@gmail.com">Email Directly</a>
+              <button class="btn btn-ghost" type="button" id="copyEmailBtn">Copy Email</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card glass contact-info">
+          <h3 class="card-heading">Direct Channels</h3>
+
+          <div class="contact-item">
+            <strong>Email</strong>
+            <a class="contact-link muted" href="mailto:nabilausaf0@gmail.com">nabilausaf0@gmail.com</a>
           </div>
-        </form>
-      </div>
 
-      <aside class="card glass contact-info">
-        <h3 class="section-title">Get in touch</h3>
-        <div class="contact-item">
-          <strong>Email</strong>
-          <div class="muted">smnabilausaf@gmail.com</div>
-        </div>
-        <div class="contact-item">
-          <strong>Phone</strong>
-          <div class="muted">01748146625</div>
-        </div>
-        <div class="contact-item">
-          <strong>GitHub</strong>
-          <a class="muted" href="https://github.com/AvengerNabil" target="_blank">github.com/AvengerNabil</a>
-        </div>
-      </aside>
+          <div class="contact-item">
+            <strong>Phone</strong>
+            <a class="contact-link muted" href="tel:+8801748146625">01748146625</a>
+          </div>
+
+          <div class="contact-item">
+            <strong>Location</strong>
+            <div class="muted">Dhaka, Bangladesh</div>
+          </div>
+
+          <div class="contact-item">
+            <strong>Developer &amp; Social Profiles</strong>
+            <div class="contact-links-list">
+              <a class="contact-link muted" href="https://github.com/AvengerNabil" target="_blank" rel="noopener noreferrer">GitHub — github.com/AvengerNabil</a>
+              <a class="contact-link muted" href="https://www.linkedin.com/in/nabilausaf/" target="_blank" rel="noopener noreferrer">LinkedIn — linkedin.com/in/nabilausaf</a>
+              <a class="contact-link muted" href="https://codeforces.com/profile/AvengerNabil" target="_blank" rel="noopener noreferrer">Codeforces — AvengerNabil</a>
+              <a class="contact-link muted" href="https://www.facebook.com/s.m.nabil.ausaf/" target="_blank" rel="noopener noreferrer">Facebook — S. M. Nabil Ausaf</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <strong>Curriculum Vitae</strong>
+            <div class="cv-callout-actions" style="margin-top:8px">
+              <a class="btn btn-secondary btn-compact" href="assets/Nabil_Ausaf_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+              <a class="btn btn-primary btn-compact" href="assets/Nabil_Ausaf_CV.pdf" download="Nabil_Ausaf_CV.pdf">Download CV</a>
+            </div>
+          </div>
+        </aside>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-        © <span id="year"></span> S M Nabil Ausaf
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> S. M. Nabil Ausaf · Dhaka, Bangladesh</div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="assets/Nabil_Ausaf_CV.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+        <a href="assets/Nabil_Ausaf_CV.pdf" download="Nabil_Ausaf_CV.pdf">Download CV</a>
+      </div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    function sendMail(e){
-      e.preventDefault();
-      const f = e.target;
-      const name = encodeURIComponent(f.name.value.trim());
-      const from = encodeURIComponent(f.email.value.trim());
-      const body = encodeURIComponent(`From: ${name} (${from})%0D%0A%0D%0A${f.message.value.trim()}`);
-      const subject = encodeURIComponent('Portfolio contact from ' + name);
-      window.location.href = `mailto:smnabilausaf@gmail.com?subject=${subject}&body=${body}`;
-    }
-
-    // small nav active on scroll
-    const links = document.querySelectorAll('.nav a[href^="#"]');
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        const id = entry.target.id;
-        const link = document.querySelector(`.nav a[href="#${id}"]`);
-        if(link) link.classList.toggle('active', entry.isIntersecting);
-      });
-    }, {threshold: 0.45});
-
-    document.querySelectorAll('section[id]').forEach(s => obs.observe(s));
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
-
-
-
