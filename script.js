@@ -8,10 +8,10 @@ const PROJECTS = [
   {
     title: 'AstraVital AI',
     category: 'ai',
-    categoryLabel: 'AI & Research',
+    categoryLabel: 'AI & Research Web App',
     featured: true,
     description:
-      'Astronaut health monitoring and 3D digital twin platform built for NASA Space Apps Challenge 2026, integrating NASA OSDR, GeneLab, and NTRS datasets with live 10-parameter telemetry streaming, Three.js 3D organ stress visualization, and explainable AI clinical decision support.',
+      'Astronaut health monitoring and 3D digital twin web platform built for NASA Space Apps Challenge 2026, integrating NASA OSDR, GeneLab, and NTRS datasets with live 10-parameter telemetry streaming, Three.js 3D organ stress visualization, and explainable AI clinical decision support.',
     tech: ['Node.js', 'Express', 'Three.js', 'Chart.js', 'Capacitor Android', 'NASA OSDR / NTRS'],
     github: 'https://github.com/AvengerNabil/astravital-ai',
     live: 'https://astravital-ai.vercel.app',
@@ -19,17 +19,17 @@ const PROJECTS = [
   {
     title: 'MediCompare BD',
     category: 'web',
-    categoryLabel: 'Full-Stack Web',
+    categoryLabel: 'Full-Stack Web App',
     featured: true,
     description:
-      'Bangladesh pharmaceutical intelligence and medicine price comparison platform indexing 21,646+ DGDA-registered medicines with sub-5ms English & Bengali fuzzy search, bioequivalent generic matching, and prescription cost-savings insights.',
+      'Bangladesh pharmaceutical intelligence and medicine price comparison web platform indexing 21,646+ DGDA-registered medicines with sub-5ms English & Bengali fuzzy search, bioequivalent generic matching, and prescription cost-savings insights.',
     tech: ['Next.js 14', 'TypeScript', 'FastAPI', 'Supabase PostgreSQL', 'Tailwind CSS', 'Framer Motion'],
     github: 'https://github.com/AvengerNabil/MEDICOMPARE-BD',
   },
   {
     title: 'Nabil AI Assistant (n8n)',
     category: 'ai',
-    categoryLabel: 'AI & Automation',
+    categoryLabel: 'AI & Web Automation',
     featured: true,
     description:
       'Omnichannel personal communication automation platform connecting Gmail OAuth 2.0 and WhatsApp Cloud API with n8n workflows, GPT-4o, Whisper ASR, Google Gemini, persistent PostgreSQL memory, and a React human-in-the-loop approval dashboard.',
@@ -59,7 +59,7 @@ const PROJECTS = [
   {
     title: 'AquaClass',
     category: 'web',
-    categoryLabel: 'Full-Stack EdTech',
+    categoryLabel: 'Full-Stack Web App',
     featured: true,
     preview: 'https://raw.githubusercontent.com/AvengerNabil/AquaClass/main/screenshots/01_landing_page.png',
     description:
@@ -70,20 +70,20 @@ const PROJECTS = [
   {
     title: 'HostelHub Pro',
     category: 'web',
-    categoryLabel: 'Full-Stack SaaS',
+    categoryLabel: 'Full-Stack Web SaaS',
     featured: true,
     description:
-      'Smart hostel and meal management SaaS system featuring live daily meal tracking, bazar cost logging, utility bill splitting, automated meal-rate billing, CSV audit ledger exports, and dual Admin/Resident dashboards.',
+      'Smart hostel and meal management SaaS web application featuring live daily meal tracking, bazar cost logging, utility bill splitting, automated meal-rate billing, CSV audit ledger exports, and dual Admin/Resident dashboards.',
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PapaParse'],
     github: 'https://github.com/AvengerNabil/hostelhub-pro',
   },
   {
     title: '7 Years. Zero Distance.',
     category: 'web',
-    categoryLabel: 'Interactive Web',
+    categoryLabel: 'Interactive Website',
     featured: true,
     description:
-      'Cinematic interactive tribute web experience featuring an animated starfield canvas, scroll-progress timeline, Polaroid & Masonry photo lightbox, interactive flight-path globe, and a custom Web Audio ambient soundscape.',
+      'Cinematic interactive tribute website featuring an animated starfield canvas, scroll-progress timeline, Polaroid & Masonry photo lightbox, interactive flight-path globe, and a custom Web Audio ambient soundscape.',
     tech: ['React 18', 'TypeScript', 'Vite 6', 'Tailwind CSS', 'Framer Motion', 'Web Audio API'],
     github: 'https://github.com/AvengerNabil/Friends',
     live: 'https://seven-years-zero-distance.vercel.app',
@@ -121,7 +121,7 @@ const PROJECTS = [
   {
     title: 'E-Voting System (Web)',
     category: 'web',
-    categoryLabel: 'Web System',
+    categoryLabel: 'Web Application',
     featured: false,
     description:
       'Digital voting web system designed to support organized election workflows, voter authentication, ballot submission, and structured vote handling.',
@@ -131,11 +131,11 @@ const PROJECTS = [
   {
     title: 'Hostel Management System (Web)',
     category: 'web',
-    categoryLabel: 'Web System',
+    categoryLabel: 'Web Application',
     featured: false,
     description:
       'Web-based hostel administration platform with user management, room allocation, accommodation records, and SQLite database handling.',
-    tech: ['Python', 'SQLite', 'HTML', 'CSS'],
+    tech: ['Python', 'SQLite', 'HTML5', 'CSS3'],
     github: 'https://github.com/AvengerNabil/Projectrs/tree/main/hostel_web',
   },
   {
@@ -151,21 +151,21 @@ const PROJECTS = [
   {
     title: 'VogueVibe Clothing',
     category: 'web',
-    categoryLabel: 'E-Commerce Web',
+    categoryLabel: 'E-Commerce Website',
     featured: false,
     description:
-      'Fashion-focused web application built for clean clothing product presentation and user-friendly online shopping experiences.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
+      'Fashion-focused e-commerce website built for clean clothing product presentation and user-friendly online shopping experiences.',
+    tech: ['HTML5', 'CSS3', 'JavaScript'],
     github: 'https://github.com/AvengerNabil/Projectrs/tree/main/voguevibe-clothing',
   },
   {
     title: 'Electronic Shop Storefront',
     category: 'web',
-    categoryLabel: 'Retail Web App',
+    categoryLabel: 'E-Commerce Website',
     featured: false,
     description:
-      'Interactive retail storefront organizing electronics product listings with shopping cart management and persistent browser storage.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'LocalStorage'],
+      'Interactive retail storefront website organizing electronics product listings with shopping cart management and persistent browser storage.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'LocalStorage'],
     github: 'https://github.com/AvengerNabil/Projectrs/tree/main/Electronic%20Shop(Shopnil)',
   },
   {
@@ -185,7 +185,7 @@ const PROJECTS = [
     featured: false,
     description:
       'Interactive browser and desktop game suite including Time Loop Dodge (HTML), Scientific Calculator, Snake Game, Bubble Shooter, Pong, Tic-Tac-Toe, and Maramari Game.',
-    tech: ['Python', 'Pygame', 'HTML', 'Game Logic'],
+    tech: ['Python', 'Pygame', 'HTML5', 'Game Logic'],
     github: 'https://github.com/AvengerNabil/Projectrs',
   },
 ];
@@ -405,7 +405,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Dynamic role rotator in hero (respects reduced motion)
   const roleEl = document.getElementById('roleRotator');
   const roles = [
-    'Full-Stack Developer',
+    'Full-Stack Web Developer',
     'Android & Mobile App Developer',
     'AI/ML & Cybersecurity Researcher',
     'Computer Science Researcher',
@@ -423,7 +423,27 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 3200);
   }
 
-  // Mobile menu toggle
+  // Subtle one-time reveal for section headers (does not touch navbar)
+  if (!prefersReduced && 'IntersectionObserver' in window) {
+    const headers = document.querySelectorAll('.section-header');
+    const revealObs = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    headers.forEach((h) => {
+      h.classList.add('reveal-ready');
+      revealObs.observe(h);
+    });
+  }
+
+  // Mobile menu toggle (normal flow header, no scroll listeners)
   const navToggle = document.getElementById('navToggle');
   const siteNav = document.getElementById('siteNav');
   if (navToggle && siteNav) {
@@ -440,21 +460,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-
-  // Active nav highlighting on scroll
-  const sectionObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const id = entry.target.id;
-        document.querySelectorAll('.nav a[href^="#"]').forEach((link) => {
-          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-        });
-      });
-    },
-    { rootMargin: '-22% 0px -58% 0px', threshold: 0.05 }
-  );
-  document.querySelectorAll('section[id]').forEach((section) => sectionObserver.observe(section));
 
   // Contact form mailto handler
   const contactForm = document.getElementById('contactForm');
